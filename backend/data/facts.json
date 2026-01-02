@@ -1,0 +1,22 @@
+{
+    "full_name": "Paarth Koustubh Phalnikar",
+    "name": "Mintroll",
+    "current_role": "Full-Stack developer",
+    "location": "Mumbai",
+    "email": "paarth.phalnikar@gmail.com",
+    "website": "paarthphalnikar.com",
+    "contactnumber": "8291711084",
+    "specialties": [
+      "frontend developer",
+      "backend developer",
+      "web developer"
+    ],
+    "years_experience": 2,
+    "education": [
+      {
+        "degree": "BSC economics and finance",
+        "institution": "university of london",
+        "year": "2024"
+      }
+    ]
+  }
